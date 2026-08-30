@@ -30,6 +30,11 @@ jobs:
           - fuzz_zk_verifier
           - fuzz_credential_issuance
           - fuzz_batch_operations
+          - fuzz_aggregate_proof
+          - fuzz_contract_entry_points
+          - fuzz_credential_metadata
+          - fuzz_quorum_proof
+          - fuzz_sbt_registry
     steps:
       - uses: actions/checkout@v4
 
@@ -58,6 +63,11 @@ jobs:
           - fuzz_zk_verifier
           - fuzz_credential_issuance
           - fuzz_batch_operations
+          - fuzz_aggregate_proof
+          - fuzz_contract_entry_points
+          - fuzz_credential_metadata
+          - fuzz_quorum_proof
+          - fuzz_sbt_registry
     steps:
       - uses: actions/checkout@v4
 
